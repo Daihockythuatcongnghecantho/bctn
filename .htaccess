@@ -1,0 +1,17 @@
+# Chặn truy cập file .env từ trình duyệt
+<Files ".env">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Chặn truy cập config.php từ trình duyệt
+<Files "config.php">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Cho phép các file PHP khác hoạt động bình thường
+<FilesMatch "\.(php)$">
+    Order allow,deny
+    Allow from all
+</FilesMatch>
